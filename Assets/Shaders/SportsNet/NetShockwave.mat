@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-6419111286735654796
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 10
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: NetShockwave
+  m_Shader: {fileID: -6465566751694194690, guid: 50fd3f9f1c39b474e92ed5d426416cd5,
+    type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _METALLIC
+  m_InvalidKeywords:
+  - _EMISSION
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 62ac1a8778e4a1e44a68fd8e7219cf44, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicMap:
+        m_Texture: {fileID: 2800000, guid: cadc2cdf41cd9f143b274b616a20a77a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMap:
+        m_Texture: {fileID: 2800000, guid: c5c9df4ca18d9ba49bf7486912201ca2, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AlphaClip: 0.342
+    - _Brightness: 1
+    - _FadeDuration: 2
+    - _ImpactTime: 787.5
+    - _METALLIC: 1
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _RippleDistance: 1.4104466
+    - _RippleIntensity: 0
+    - _RipplePercentage: 1
+    - _RippleSpeed: 1
+    - _RippleStength: 0.3
+    - _RippleThickness: 0.8
+    - _RippleTime: 1.0049328
+    - _RippleWidth: 0.3210774
+    - _ShockwaveIntensity: 0.5
+    - _ShockwaveSpeed: 10
+    - _Smoothness: 0
+    - _Speed: 1
+    - _WaveWidth: 0.05
+    - _XRMotionVectorsPass: 1
+    m_Colors:
+    - _ImpactDirection: {r: 1, g: 0, b: 0, a: 0}
+    - _ImpactPoint: {r: 0, g: 0, b: 0, a: 0}
+    - _RippleCenter: {r: -0.8898422, g: -0.18343095, b: 0.05, a: 0}
+    - _RippleDirection: {r: 0, g: 0, b: 1, a: 0}
+    - _RippleOrigin: {r: 1.417559, g: 0.89593434, b: -0.0050000027, a: 0}
+    - _Tint: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
